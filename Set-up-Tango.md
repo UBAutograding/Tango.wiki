@@ -42,8 +42,8 @@ If you are on OS X, append the --user flag when installing the dependencies to a
 
 ### Running Tango
 
-See [the start up guide](https://github.com/autolab/Tango/wiki/Running-Tango).
+See [the start up guide](https://github.com/daviddob/Tango/wiki/Running-Tango).
 
 ### Testing Your Setup
 
-See [the testing guide](https://github.com/autolab/Tango/wiki/Testing-Tango).
+See [the testing guide](https://github.com/daviddob/Tango/wiki/Testing-Tango).
