@@ -12,7 +12,7 @@ This is a guide to setup a fully self-sufficient Tango deployment environment ou
 1. Clone the Tango repo
 
     ```sh
-    $ git clone https://github.com/autolab/Tango.git; cd Tango
+    $ git clone https://github.com/daviddob/Tango.git; cd Tango
     ```
 
 2. Create a `config.py` file from the given template.  
@@ -44,7 +44,7 @@ This is a guide to setup a fully self-sufficient Tango deployment environment ou
 
 9. Run `curl localhost:<nginxPort>` to ensure everything was setup correctly and that Nginx is correctly routing requests. You should see a hello world message from Tango.
 
-10. Follow [these directions](https://github.com/autolab/Tango/wiki/Set-up-Local-Docker-VMMS) to get started with setting up the localDocker VMMS for Tango within the Docker container. Note that this VMMS can be substituted for any other one on the list of supported VMMS's.
+10. Follow [these directions](https://github.com/daviddob/Tango/wiki/Set-up-Local-Docker-VMMS) to get started with setting up the localDocker VMMS for Tango within the Docker container. Note that this VMMS can be substituted for any other one on the list of supported VMMS's.
 
 11. Once you have the localDocker VMMS set up, leave the tango_deployment container by typing exit and once back in the host shell run the following command to get the name of your production container.
 
@@ -126,4 +126,4 @@ This is a guide to setup a fully self-sufficient Tango deployment environment ou
     $ service erwin status
     ```
 
-20. Test the setup using [the testing guide](https://github.com/autolab/Tango/wiki/Testing-Tango).
+20. Test the setup using [the testing guide](https://github.com/daviddob/Tango/wiki/Testing-Tango).
