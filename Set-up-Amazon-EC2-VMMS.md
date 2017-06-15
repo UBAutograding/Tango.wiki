@@ -1,12 +1,12 @@
 ### Introduction
 
-This is a guide to set up Tango to run jobs on an Amazon EC2 VM. If you have yet to set up Tango itself, please see the guide on [Setting up Tango](https://github.com/autolab/Tango/wiki/Setting-up-Tango) first.
+This is a guide to set up Tango to run jobs on an Amazon EC2 VM. If you have yet to set up Tango itself, please see the guide on [Setting up Tango](https://github.com/daviddob/Tango/wiki/Setting-up-Tango) first.
 
 ### Instructions
 
 1. Enter your AWS credentials in `/etc/boto.cfg`.
 
-2. Create a new EC2 linux instance and follow the steps to [set up a Tango VM](https://github.com/autolab/Tango/wiki/Set-up-VMs-for-Jobs) for this instance.
+2. Create a new EC2 linux instance and follow the steps to [set up a Tango VM](https://github.com/daviddob/Tango/wiki/Set-up-VMs-for-Jobs) for this instance.
 
 3. From the AWS console, right click on the instance and create an image.
 
