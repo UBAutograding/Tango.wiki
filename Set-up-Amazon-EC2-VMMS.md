@@ -1,6 +1,6 @@
 ### Introduction
 
-This is a guide to set up Tango to run jobs on an Amazon EC2 VM. If you have yet to set up Tango itself, please see the guide on [Setting up Tango](https://github.com/daviddob/Tango/wiki/Setting-up-Tango) first.
+This is a guide to set up Tango to run jobs on an Amazon EC2 VM. If you have yet to set up Tango itself, please see the guide on [Setting up Tango](https://github.com/daviddob/Tango/wiki/Set-up-Tango) first.
 
 ### Instructions
 
