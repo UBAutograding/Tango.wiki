@@ -1,6 +1,6 @@
 ### Introduction
 
-This is a guide to starting the Tango server. If you have yet to set up Tango itself, please see the guide on [Setting up Tango](https://github.com/autolab/Tango/wiki/Setting-up-Tango) first.
+This is a guide to starting the Tango server. If you have yet to set up Tango itself, please see the guide on [Setting up Tango](https://github.com/daviddob/Tango/wiki/Set-up-Tango) first.
 
 ### Instructions
 
