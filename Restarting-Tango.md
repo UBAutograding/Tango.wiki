@@ -31,6 +31,10 @@ The following three processes should not appear
 ... python /opt/TangoService/Tango/restful-tango/server.py 8611
 ... python /opt/TangoService/Tango/restful-tango/server.py 8610
 ```
+If they are not stopped, kill the pids
+```
+kill -9 {pid}
+```
 6. Start the Redis service
 ```
 supervisorctl start redis_server
