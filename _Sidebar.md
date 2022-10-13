@@ -31,6 +31,5 @@
 - [[Autolab]]
 
 #### Troubleshooting
-- [[]]
 - [[Restarting Tango]]
 
