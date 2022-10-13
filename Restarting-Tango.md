@@ -27,9 +27,9 @@ ps aux
 ```
 The following three processes should not appear
 ```
-root      23250 21.4  0.0 1938000 16188 pts/0   Rl   Sep15 8316:47 python /opt/TangoService/Tango/jobManager.py
-root      23251  0.0  0.0  67548  1416 pts/0    S    Sep15   0:00 python /opt/TangoService/Tango/restful-tango/server.py 8611
-root      23254  1.4  0.4 630512 311336 pts/0   Sl   Sep15 555:14 python /opt/TangoService/Tango/restful-tango/server.py 8610
+... python /opt/TangoService/Tango/jobManager.py
+... python /opt/TangoService/Tango/restful-tango/server.py 8611
+... python /opt/TangoService/Tango/restful-tango/server.py 8610
 ```
 6. Start the Redis service
 ```
