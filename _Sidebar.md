@@ -10,6 +10,7 @@
 - Set up Dist Docker VMMS
 - [[Set up Amazon EC2 VMMS]]
 - [[Set up VMs for Jobs]]
+- [[Updating a Grading Image]]
 
 #### Deployment
 
@@ -28,4 +29,8 @@
 
 #### External Services
 - [[Autolab]]
+
+#### Troubleshooting
+- [[]]
+- [[Restarting Tango]]
 
