@@ -16,7 +16,11 @@ Use this guide when an instructor requests that a grading image for their course
 ```
 docker build -t ubautograding/{image_name}:{tag} - < {dockerfile_name}
 ```
-5. Push the new image to DockerHub
+5. Mark this tag as latest
+```
+docker tag ubautograding/{image_name}:{tag} ubautograding/{image_name}:latest
+```
+6. Push the new image to DockerHub
 ```
 docker login
 docker push ubautograding/{image_name}:{tag}
@@ -34,5 +38,5 @@ cd ~/Scripts/parallel_ssh
 ```
 3. Run Dave's magic script, sit back, and enjoy!
 ```
-./pull_image.sh ubautograding/{image_name}:{tag}
+./pull_image.sh ubautograding/{image_name}
 ```
