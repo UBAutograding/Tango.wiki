@@ -36,7 +36,8 @@ sudo su autograder
 ```
 cd ~/Scripts/parallel_ssh
 ```
-3. Run Dave's magic script, sit back, and enjoy!
+3. Be sure that your new tag is also tagged as latest on DockerHub. The following script will take the latest tag and Tango will use the latest tag
+4. Run Dave's magic script, sit back, and enjoy!
 ```
 ./pull_image.sh ubautograding/{image_name}
 ```
