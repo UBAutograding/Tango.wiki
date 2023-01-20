@@ -12,9 +12,9 @@ Use this guide when an instructor requests that a grading image for their course
 1. Review and merge PR with the Dockerfile for the new image
 2. Log in to any x86 box that can build Docker containers
 3. clone/pull the Tango repo
-4. Build the Docker image from your updated file
+4. Build the Docker image from your updated file. If the image is for a specific course, use "cse_###" as the image_name. Use yyyy.mm.dd as the format for the tag. eg "ubautograding/cse_312:2023.01.20"
 ```
-docker build -t ubautograding/{image_name} - < {dockerfile_name}
+docker build -t ubautograding/{image_name}:{tag} - < {dockerfile_name}
 ```
 5. Push the new image to DockerHub
 ```
