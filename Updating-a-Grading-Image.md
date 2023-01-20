@@ -34,5 +34,5 @@ cd ~/Scripts/parallel_ssh
 ```
 3. Run Dave's magic script, sit back, and enjoy!
 ```
-./pull_image.sh ubautograding/{image_name}
+./pull_image.sh ubautograding/{image_name}:{tag}
 ```
