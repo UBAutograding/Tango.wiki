@@ -23,7 +23,7 @@ docker tag ubautograding/{image_name}:{tag} ubautograding/{image_name}:latest
 6. Push the new image to DockerHub
 ```
 docker login
-docker push ubautograding/{image_name}:{tag}
+docker push ubautograding/{image_name}
 ```
 
 # Deploy the New Image to All Nodes
